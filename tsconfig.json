@@ -1,0 +1,27 @@
+{
+  "compilerOptions": {
+    "target": "ES2017",
+    "module": "commonjs",
+    "outDir": "./dist", // Output directory for compiled files
+    "rootDir": "./src", // Source directory for TypeScript files
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "typeRoots": ["./src/models/SessionData", "./node_modules/@types"],
+    "baseUrl": "src",
+    "paths": {
+      "@config/*": ["config/*"],
+      "@utils/*": ["utils/*"],
+      "@app/*": ["app/*"]
+    }
+  },
+  "include": [
+    "src/**/*"
+  ], // Include all files in the src directory
+  "exclude": [
+    "node_modules",
+    "**/*.test.ts",
+    "dist"
+  ] // Exclude test files and node_modules
+}
